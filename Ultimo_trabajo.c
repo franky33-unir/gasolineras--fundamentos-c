@@ -24,7 +24,7 @@ int main() {
     int opcion;
 
     printf("Trabajo realizado por : \n");
-    printf("Francisco Martos Seres con DNI 39428743G\n");
+    printf("FMS\n");
 
     if (cargarGasolineras("C:\\Users\\lvact\\Downloads\\gasolina.csv") == -1) {
         printf("Error cargando gasolineras\n");
